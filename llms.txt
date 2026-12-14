@@ -1,6 +1,6 @@
 # Uladzislau Rybakou - Backend / Full Stack Engineer
 
-> Backend and Full Stack Engineer with 5+ years of commercial experience specializing in TypeScript and Node.js (NestJS, Hono, Express), PostgreSQL, event-driven distributed systems (Kafka, BullMQ, Redis), React web applications, and production AI pipelines. Creator of [Ściežka](https://scezka.com), [SplitBill](https://botsplit.com), and [NeyroNews](https://neyronews.com).
+> Backend and Full Stack Engineer with 5+ years of commercial experience specializing in TypeScript and Node.js (NestJS, Hono, Express), PostgreSQL, event-driven distributed systems (Kafka, BullMQ, Redis), React web applications, and production AI pipelines. Creator of [Scezka](https://scezka.com), [SplitBill](https://botsplit.com), and [NeyroNews](https://neyronews.com).
 
 ## Contact Information
 - Website: https://rybakou.com/
@@ -39,7 +39,7 @@
 
 ## Featured Projects
 
-### Ściežka (Ścieżka): Outdoor Route-Planning Platform ([scezka.com](https://scezka.com))
+### Scezka: Outdoor Route-Planning Platform ([scezka.com](https://scezka.com))
 - Role: Creator & Core Architect
 - Status: Production / Live
 - Tech: TypeScript, Node.js 24, Hono, React 19, PostgreSQL / PostGIS, Drizzle ORM, Rust, MapLibre GL, Turborepo, GCP Cloud Run
